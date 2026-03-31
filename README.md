@@ -16,3 +16,12 @@ A futuristic web app that helps users learn concepts from real-world objects.
 ## ▶️ Run Locally
 ```bash
 streamlit run app.py
+
+---
+
+Then push again:
+
+```bash
+git add .
+git commit -m "Added README"
+git push
